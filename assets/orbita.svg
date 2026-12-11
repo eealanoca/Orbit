@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="case" x1="138" y1="72" x2="820" y2="980" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5C5F66"/>
+      <stop offset=".18" stop-color="#2D2F35"/>
+      <stop offset=".62" stop-color="#14161B"/>
+      <stop offset="1" stop-color="#090B0F"/>
+    </linearGradient>
+    <linearGradient id="innerCase" x1="250" y1="120" x2="775" y2="960" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#35383F"/>
+      <stop offset=".45" stop-color="#22242B"/>
+      <stop offset="1" stop-color="#101216"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="170" y1="70" x2="835" y2="975" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C5C7CC" stop-opacity=".9"/>
+      <stop offset=".25" stop-color="#7C8089" stop-opacity=".32"/>
+      <stop offset=".62" stop-color="#30333A" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#7E838D" stop-opacity=".55"/>
+    </linearGradient>
+    <radialGradient id="glass" cx="0" cy="0" r="1" gradientTransform="translate(366 197) rotate(75) scale(679 756)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9498A4" stop-opacity=".2"/>
+      <stop offset=".6" stop-color="#494D58" stop-opacity=".03"/>
+      <stop offset="1" stop-color="#030407" stop-opacity=".35"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="302" y1="244" x2="688" y2="774" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FBFCFD"/>
+      <stop offset=".18" stop-color="#D8DAE0"/>
+      <stop offset=".42" stop-color="#777D89"/>
+      <stop offset=".57" stop-color="#D3D7DF"/>
+      <stop offset=".78" stop-color="#E5E7EB"/>
+      <stop offset="1" stop-color="#626875"/>
+    </linearGradient>
+    <linearGradient id="disc" x1="372" y1="292" x2="649" y2="762" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5B606B"/>
+      <stop offset=".36" stop-color="#363B47"/>
+      <stop offset="1" stop-color="#121722"/>
+    </linearGradient>
+    <linearGradient id="orbit" x1="171" y1="705" x2="825" y2="329" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#707785"/>
+      <stop offset=".25" stop-color="#FCFCFE"/>
+      <stop offset=".46" stop-color="#C6CBD5"/>
+      <stop offset=".68" stop-color="#7F8795"/>
+      <stop offset="1" stop-color="#E1E5EB"/>
+    </linearGradient>
+    <linearGradient id="orbitBack" x1="220" y1="683" x2="806" y2="335" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5B6371"/>
+      <stop offset=".55" stop-color="#858E9E"/>
+      <stop offset="1" stop-color="#D8DFEA"/>
+    </linearGradient>
+    <linearGradient id="hub" x1="466" y1="455" x2="549" y2="568" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F3F5F9"/>
+      <stop offset=".42" stop-color="#B0B8C6"/>
+      <stop offset="1" stop-color="#626C7E"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Layered graphite glass enclosure, with an independent fine metal edge. -->
+  <rect x="43" y="49" width="938" height="938" rx="215" fill="#040509" fill-opacity=".35"/>
+  <rect x="38" y="35" width="948" height="948" rx="219" fill="url(#case)"/>
+  <rect x="43" y="40" width="938" height="938" rx="215" stroke="url(#edge)" stroke-width="3"/>
+  <rect x="59" y="56" width="906" height="906" rx="200" fill="url(#innerCase)"/>
+  <rect x="59" y="56" width="906" height="906" rx="200" fill="url(#glass)"/>
+  <path d="M102 328V260C102 171 169 102 260 102H657" stroke="#F6F7FB" stroke-opacity=".12" stroke-width="3" stroke-linecap="round"/>
+  <path d="M902 690V765C902 852 845 909 759 909H393" stroke="#A9B0BD" stroke-opacity=".11" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- The orbit is split around the storage disc so its depth survives at small sizes. -->
+  <ellipse cx="514" cy="735" rx="240" ry="54" fill="#03050B" fill-opacity=".24"/>
+  <path d="M222 689C175 620 279 463 455 362C632 261 814 240 854 303C877 338 857 392 803 452" stroke="#070A12" stroke-opacity=".5" stroke-width="42" stroke-linecap="round"/>
+  <path d="M222 676C175 607 279 450 455 349C632 248 814 227 854 290C877 325 857 379 803 439" stroke="url(#orbitBack)" stroke-width="24" stroke-linecap="round"/>
+
+  <!-- A silver storage platter floating above a dark concentric core. -->
+  <circle cx="512" cy="522" r="252" fill="#05070D" fill-opacity=".7"/>
+  <circle cx="512" cy="507" r="246" fill="url(#metal)"/>
+  <circle cx="512" cy="507" r="237" stroke="#FFFFFF" stroke-opacity=".18" stroke-width="2"/>
+  <circle cx="512" cy="507" r="187" fill="url(#disc)"/>
+  <circle cx="512" cy="507" r="182" stroke="#090E17" stroke-opacity=".8" stroke-width="5"/>
+  <circle cx="512" cy="507" r="165" stroke="#CBD1DB" stroke-opacity=".12" stroke-width="2"/>
+  <path d="M326 428C355 360 421 320 498 320" stroke="#F5F6FA" stroke-opacity=".38" stroke-width="3" stroke-linecap="round"/>
+  <path d="M729 520C723 628 634 717 522 724" stroke="#FFFFFF" stroke-opacity=".15" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="512" cy="507" r="62" fill="url(#hub)"/>
+  <circle cx="512" cy="507" r="52" stroke="#FAFBFF" stroke-opacity=".25" stroke-width="2"/>
+  <circle cx="512" cy="507" r="29" fill="#17202D"/>
+  <circle cx="512" cy="507" r="25" fill="#10151E"/>
+
+  <!-- Foreground orbit with a fine edge reflection and a single luminous satellite. -->
+  <path d="M854 303C894 366 784 518 609 619C432 720 264 752 222 689" stroke="#0A0D15" stroke-opacity=".75" stroke-width="38" stroke-linecap="round"/>
+  <path d="M854 290C894 353 784 505 609 606C432 707 264 739 222 676" stroke="url(#orbit)" stroke-width="25" stroke-linecap="round"/>
+  <path d="M845 289C876 347 773 494 601 594C428 694 269 725 232 671" stroke="#FFFFFF" stroke-opacity=".46" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="271" cy="699" r="26" fill="#202936" stroke="#EDF0F7" stroke-width="6"/>
+  <circle cx="265" cy="693" r="8" fill="#FAFBFF" fill-opacity=".9"/>
+</svg>
