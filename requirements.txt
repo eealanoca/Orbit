@@ -1,0 +1,2 @@
+# Prefer the distribution's python3-pyqt5 package for /usr/bin/python3.
+PyQt5>=5.15,<6

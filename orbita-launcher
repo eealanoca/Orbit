@@ -1,0 +1,4 @@
+#!/bin/sh
+app_dir=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+unset PYTHONPATH PYTHONHOME QT_PLUGIN_PATH QT_QPA_PLATFORM_PLUGIN_PATH
+exec /usr/bin/python3 -I "$app_dir/launch.py" "$@"
